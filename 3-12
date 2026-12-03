@@ -1,0 +1,19 @@
+def is_armstrong(num):
+    # Negative numbers are not Armstrong numbers
+    if num < 0:
+        return False
+        
+    digits = str(num)
+    power = len(digits)
+    
+    # Raise each digit to the power of total digits and sum them
+    total = sum(int(digit) ** power for digit in digits)
+    
+    return total == num
+
+# Example usage
+number = 153
+if is_armstrong(number):
+    print(f"{number} is an Armstrong number.")
+else:
+    print(f"{number} is not an Armstrong number.")
