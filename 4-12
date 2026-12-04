@@ -1,0 +1,27 @@
+import java.util.LinkedList;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a LinkedList
+        LinkedList<String> list = new LinkedList<>();
+
+        // Add elements
+        list.add("Java");
+        list.add("Python");
+        list.addFirst("C++");      // Adds to the beginning
+        list.addLast("JavaScript"); // Adds to the end
+
+        // Access elements
+        System.out.println("First: " + list.getFirst()); // C++
+        System.out.println("Index 2: " + list.get(2));   // Python
+
+        // Remove elements
+        list.remove("Python");
+        list.removeFirst();
+
+        // Iterate through the list
+        for (String lang : list) {
+            System.out.println(lang);
+        }
+    }
+}
