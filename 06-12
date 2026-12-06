@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public static void main(String[] args){
+    Scanner n=new Scanner(System.in);
+    System.out.println("THE NUMBER OF ELEMENTS");
+    int a=n.nextInt();
+    int[] arr = new int[a];
+    for(int i=0;i<a;i++){
+        System.out.println("ENTER THE ELEMENT IN THE STACK");
+        arr[i]=n.nextInt();
+    }
+    System.out.println("LAST ELEMENT IN STACK");
+    System.out.print(arr[a-1]);
+}
