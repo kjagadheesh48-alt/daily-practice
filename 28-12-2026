@@ -1,0 +1,29 @@
+
+public static void main(String[] args){
+    int ar=153;
+    int a=ar;
+   int count=0;
+    for(int i=0;ar>0;i++){
+        count ++;
+        ar=ar/10;
+    }
+    int s=0;
+    ar=a;
+for(int i=0;ar>0;i++){
+    int k=ar%10;
+
+    int r=1;
+    for(int j=0;count>j;j++){
+        r=r*k; 
+    }
+        ar=ar/10;
+        s=s+r;
+}
+System.out.println(s);
+if(a==s){
+    System.out.print("AMSTRONG NUMBER");
+}
+else{
+    System.out.println("NOT AN AMSTRONG NUMBER");
+}
+}
