@@ -1,0 +1,8 @@
+// 1. Declare with a fixed size (elements get default values: 0, false, or null)
+int[] numbers = new int[3];
+numbers[0] = 10;
+numbers[1] = 20;
+numbers[2] = 30;
+
+// 2. Declare and initialize directly with values
+String[] fruits = {"Apple", "Banana", "Cherry"};
